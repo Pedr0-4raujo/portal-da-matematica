@@ -1,6 +1,4 @@
-# Portal da Matemática
-
-# ====================
+# \### Portal da Matemática
 
 # 
 
@@ -8,9 +6,7 @@
 
 # 
 
-# Sobre o projeto
-
-# \---------------
+# \### Sobre o projeto
 
 # 
 
@@ -22,9 +18,7 @@
 
 # 
 
-# Objetivos
-
-# \---------
+# \### Objetivos
 
 # 
 
@@ -38,9 +32,7 @@
 
 # 
 
-# Tecnologias e recursos
-
-# \----------------------
+# \### Tecnologias e recursos
 
 # 
 
@@ -50,9 +42,7 @@
 
 # 
 
-# Desenvolvedores
-
-# \---------------
+# \### Desenvolvedores
 
 # 
 
@@ -64,9 +54,7 @@
 
 # 
 
-# Solicitante do projeto
-
-# \----------------------
+# \### Solicitante do projeto
 
 # 
 
@@ -74,9 +62,7 @@
 
 # 
 
-# Finalidade
-
-# \----------
+# \### Finalidade
 
 # 
 
@@ -88,5 +74,5 @@
 
 # 
 
-# Desenvolvido por Pedro de Araújo Freitas, Murilo Teles Bringel e Pedro Fernandes.
+# Desenvolvido por \*\*Pedro de Araújo Freitas\*\*, \*\*Murilo Teles Bringel\*\* e \*\*Pedro Fernandes\*\*.
 
