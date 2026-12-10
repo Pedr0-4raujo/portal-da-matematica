@@ -1,8 +1,46 @@
+# <div align="center">
+
+# 
+
 # \# Portal da Matemática
 
 # 
 
-# Portal desenvolvido para reunir e disponibilizar os materiais de apoio das aulas de Matemática, facilitando o acesso dos alunos aos slides e conteúdos apresentados durante as aulas.
+# \*\*Portal web para centralizar e disponibilizar materiais de apoio das aulas de Matemática, reunindo páginas HTML e apresentações em PDF.\*\*
+
+# 
+
+# !\[HTML](https://img.shields.io/badge/HTML-Estrutura-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+
+# !\[PDF](https://img.shields.io/badge/PDF-Slides%20e%20Materiais-DC2626?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)
+
+# !\[Status](https://img.shields.io/badge/status-conclu%C3%ADdo-2E7D32?style=for-the-badge)
+
+# 
+
+# Organização e acesso rápido aos conteúdos apresentados em sala de aula
+
+# 
+
+# \[Sobre o projeto](#sobre-o-projeto) •
+
+# \[Objetivos](#objetivos) •
+
+# \[Tecnologias e recursos](#tecnologias-e-recursos) •
+
+# \[Finalidade](#finalidade) •
+
+# \[Solicitante](#solicitante-do-projeto) •
+
+# \[Desenvolvedores](#desenvolvedores)
+
+# 
+
+# </div>
+
+# 
+
+# \---
 
 # 
 
@@ -14,7 +52,11 @@
 
 # 
 
-# A plataforma reúne páginas HTML e arquivos PDF correspondentes aos slides das aulas, permitindo que os estudantes acessem e consultem os conteúdos de maneira simples e organizada.
+# A plataforma reúne \*\*páginas HTML\*\* e \*\*arquivos PDF\*\* correspondentes aos slides das aulas, permitindo que os estudantes acessem e consultem os conteúdos de maneira simples e organizada.
+
+# 
+
+# \---
 
 # 
 
@@ -22,13 +64,21 @@
 
 # 
 
-# \- Facilitar o acesso dos alunos aos slides das aulas.
+# | Objetivo | Descrição |
 
-# \- Centralizar os materiais didáticos em um único ambiente.
+# |---|---|
 
-# \- Disponibilizar as apresentações em formato PDF.
+# | Acesso aos slides | Facilitar o acesso dos alunos aos slides das aulas |
 
-# \- Proporcionar uma consulta simples e prática aos conteúdos das aulas.
+# | Centralização | Centralizar os materiais didáticos em um único ambiente |
+
+# | Formato PDF | Disponibilizar as apresentações em formato PDF |
+
+# | Consulta prática | Proporcionar uma consulta simples e prática aos conteúdos das aulas |
+
+# 
+
+# \---
 
 # 
 
@@ -36,29 +86,17 @@
 
 # 
 
-# \- \*\*HTML:\*\* estruturação das páginas do portal.
+# | Recurso | Função no portal |
 
-# \- \*\*PDF:\*\* disponibilização das apresentações e dos slides das aulas.
+# |---|---|
 
-# 
+# | \*\*HTML\*\* | Estruturação das páginas do portal |
 
-# \## Desenvolvedores
-
-# 
-
-# \- Pedro de Araújo Freitas
-
-# \- Murilo Teles Bringel
-
-# \- Pedro Fernandes
+# | \*\*PDF\*\* | Disponibilização das apresentações e dos slides das aulas |
 
 # 
 
-# \## Solicitante do projeto
-
-# 
-
-# \*\*Professor José Alexandre de Mello\*\*, responsável pela solicitação do desenvolvimento do portal para utilização em suas aulas.
+# \---
 
 # 
 
@@ -74,5 +112,41 @@
 
 # 
 
-# \*Desenvolvido por Pedro de Araújo Freitas, Murilo Teles Bringel e Pedro Fernandes.\*
+# \## Solicitante do projeto
+
+# 
+
+# \*\*Professor José Alexandre de Mello\*\*, responsável pela solicitação do desenvolvimento do portal para utilização em suas aulas.
+
+# 
+
+# \---
+
+# 
+
+# \## Desenvolvedores
+
+# 
+
+# \- \*\*Pedro de Araújo Freitas\*\*
+
+# \- \*\*Murilo Teles Bringel\*\*
+
+# \- \*\*Pedro Fernandes\*\*
+
+# 
+
+# \---
+
+# 
+
+# <div align="center">
+
+# 
+
+# Desenvolvido por Pedro de Araújo Freitas, Murilo Teles Bringel e Pedro Fernandes.
+
+# 
+
+# </div>
 
