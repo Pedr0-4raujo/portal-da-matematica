@@ -46,10 +46,6 @@
 
 # 
 
-# Projeto desenvolvido por:
-
-# 
-
 # \- Pedro de Araújo Freitas
 
 # \- Murilo Teles Bringel
@@ -77,8 +73,6 @@
 # \---
 
 # 
-
-# \*\*Portal da Matemática\*\*  
 
 # Desenvolvido por Pedro de Araújo Freitas, Murilo Teles Bringel e Pedro Fernandes.
 
